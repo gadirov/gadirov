@@ -37,7 +37,7 @@
 - **Claude Code** as part of my daily development work
 - **Model Context Protocol (MCP)** for connecting models to tools and data
 - **LLM API integration** in web applications
-- **AI-assisted delivery:** in [pulse-dashboard](https://github.com/gadirov/pulse-dashboard), Claude writes the code in small pull requests. Each one must pass every CI check before it is merged, and AI authorship is stated openly.
+- **AI-assisted development** with small pull requests and CI checks on every change
 
 ## Stack
 

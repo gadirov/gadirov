@@ -2,7 +2,7 @@
 
 **Frontend engineer. React, TypeScript, Next.js, micro frontends. Baku, Azerbaijan (UTC+4).**
 
-5+ years building web interfaces, now at ABB Bank. My work is mostly on frontend architecture: splitting large apps between teams, sharing code safely, and controlling who can access what.
+5+ years building web interfaces. My work is mostly on frontend architecture: splitting large apps between teams, sharing code safely, and controlling who can access what.
 
 ## Engineering
 
